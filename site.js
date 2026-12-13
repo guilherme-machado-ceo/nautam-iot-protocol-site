@@ -65,13 +65,14 @@
       smartMobilityText:
         "Quadro HPM-D48 separado para telemetria de ônibus da SMTR no Rio de Janeiro. A implementação é opt-in, usa mapa provisório e ainda depende da homologação longitudinal.",
       smartClimateText:
-        "Fontes meteorológicas em qualificação. CEMADEN e INMET permanecem em HOLD técnico e jurídico; nenhuma fonte recebeu PASS.",
+        "Vertical em qualificação de fontes de dados para observações meteorológicas por estações físicas.",
       smartCoastText:
-        "NOAA CO-OPS é candidata à qualificação na NAUTAM-DT-06. A qualificação não pré-aprova implementação.",
+        "Vertical candidata para aplicações costeiras e oceanográficas, com qualificação de fontes como etapa própria.",
       smartWaterText:
         "Vertical candidata a uma qualificação futura delimitada, sem data ou compromisso de implementação.",
       statusIntegrated: "Integrada",
       statusExperimental: "Experimental",
+      statusQualification: "Em qualificação",
       statusCandidate: "Candidata",
       applicationsEyebrow: "Aplicações globais em investigação",
       applicationsTitle: "Uma plataforma de pesquisa para sistemas conectados",
@@ -192,13 +193,14 @@
       smartMobilityText:
         "A separate HPM-D48 frame for SMTR bus telemetry in Rio de Janeiro. The implementation is opt-in, uses a provisional map, and still depends on longitudinal approval.",
       smartClimateText:
-        "Meteorological sources under qualification. CEMADEN and INMET remain under technical and legal HOLD; no source received PASS.",
+        "A vertical qualifying data sources for meteorological observations from physical stations.",
       smartCoastText:
-        "NOAA CO-OPS is a candidate for qualification in NAUTAM-DT-06. Qualification does not pre-approve implementation.",
+        "A candidate vertical for coastal and oceanographic applications, with source qualification as a dedicated stage.",
       smartWaterText:
         "A candidate vertical for a future bounded qualification, without a delivery date or implementation commitment.",
       statusIntegrated: "Integrated",
       statusExperimental: "Experimental",
+      statusQualification: "In qualification",
       statusCandidate: "Candidate",
       applicationsEyebrow: "Global applications under investigation",
       applicationsTitle: "A research platform for connected systems",
