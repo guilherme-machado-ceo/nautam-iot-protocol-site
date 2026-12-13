@@ -1,0 +1,1214 @@
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/nautam-iot-protocol-site/_next/static/media/1bffadaabf893a1e-s.7cd81963.woff2")
+    format("woff2");
+  unicode-range: U+0100-02ff, U+1e00-1eff, U+20a0-20cf;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/nautam-iot-protocol-site/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("/nautam-iot-protocol-site/_next/static/media/28868e710e86be81-s.c30238d4.woff2")
+    format("woff2");
+  unicode-range: U+0100-02ff, U+1e00-1eff, U+20a0-20cf;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("/nautam-iot-protocol-site/_next/static/media/0c89a48fa5027cee-s.p.4564287c.woff2")
+    format("woff2");
+}
+
+:root {
+  --navy-950: #010d1a;
+  --navy-900: #041525;
+  --navy-850: #071c2d;
+  --navy-800: #091f32;
+  --navy-700: #0d3141;
+  --cyan-500: #00ffff;
+  --cyan-300: #66ffff;
+  --white: #f7fbfd;
+  --text: #e5eaee;
+  --muted: #a8bac7;
+  --line: rgba(102, 255, 255, 0.22);
+  --surface: rgba(9, 31, 50, 0.82);
+  --surface-strong: rgba(13, 49, 65, 0.9);
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.34);
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 32px;
+  --container: 1180px;
+  --header-height: 78px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--navy-950);
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(0, 255, 255, 0.07),
+      transparent 34rem
+    ),
+    var(--navy-950);
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--cyan-500);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1000;
+  padding: 0.75rem 1rem;
+  color: var(--navy-950);
+  background: var(--cyan-500);
+  font-weight: 800;
+  transform: translateY(-160%);
+  transition: transform 160ms ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.container {
+  width: min(calc(100% - 2.5rem), var(--container));
+  margin-inline: auto;
+}
+
+.section {
+  position: relative;
+  padding: clamp(5rem, 9vw, 8rem) 0;
+}
+
+.section-anchor {
+  scroll-margin-top: calc(var(--header-height) + 1rem);
+}
+
+.section-heading {
+  max-width: 760px;
+  margin-bottom: 3rem;
+}
+
+.section-heading h2,
+.maturity-grid h2,
+.about-grid h2 {
+  margin: 0 0 1.2rem;
+  color: var(--white);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.section-heading p,
+.maturity-grid > div > p,
+.about-grid > div > p {
+  max-width: 68ch;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+}
+
+.eyebrow {
+  margin: 0 0 0.85rem !important;
+  color: var(--cyan-500) !important;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 0.78rem !important;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  min-height: var(--header-height);
+  background: rgba(1, 13, 26, 0.78);
+  border-bottom: 1px solid transparent;
+  backdrop-filter: blur(16px);
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.site-header.scrolled {
+  background: rgba(1, 13, 26, 0.96);
+  border-color: var(--line);
+}
+
+.header-inner {
+  min-height: var(--header-height);
+  display: grid;
+  grid-template-columns: minmax(170px, 245px) 1fr auto;
+  align-items: center;
+  gap: 2rem;
+}
+
+.brand img {
+  width: min(100%, 245px);
+  height: auto;
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.site-nav a {
+  position: relative;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.site-nav a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -0.55rem;
+  left: 0;
+  height: 2px;
+  background: var(--cyan-500);
+  transform: scaleX(0);
+  transition: transform 180ms ease;
+}
+
+.site-nav a:hover::after,
+.site-nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.language-switch {
+  display: flex;
+  padding: 0.2rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(0, 255, 255, 0.04);
+}
+
+.language-switch button {
+  min-width: 2.6rem;
+  padding: 0.38rem 0.65rem;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.language-switch button[aria-pressed="true"] {
+  color: var(--navy-950);
+  background: var(--cyan-500);
+}
+
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.menu-toggle span:not(.sr-only) {
+  display: block;
+  height: 2px;
+  margin: 5px 0;
+  background: var(--cyan-500);
+  transition: transform 180ms ease;
+}
+
+.hero {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  padding: calc(var(--header-height) + 4rem) 0 6rem;
+}
+
+.hero-background,
+.application-background,
+.research-background {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background-position: center;
+  background-size: cover;
+}
+
+.hero-background {
+  background-image:
+    linear-gradient(100deg, rgba(1, 13, 26, 0.98) 20%, rgba(1, 13, 26, 0.66)),
+    url("/nautam-iot-protocol-site/bg-ocean-connections.jpeg");
+}
+
+.frequency-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  opacity: 0.15;
+  background-image:
+    linear-gradient(rgba(0, 255, 255, 0.32) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 255, 0.32) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 5%,
+    black 38%,
+    transparent 95%
+  );
+}
+
+.hero-content {
+  max-width: 980px;
+  text-align: center;
+}
+
+.hero h1 {
+  max-width: 950px;
+  margin: 0 auto 1.6rem;
+  color: var(--white);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: clamp(2.8rem, 7vw, 6.3rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+
+.hero-lead {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #c6d3dc;
+  font-size: clamp(1.08rem, 2.2vw, 1.35rem);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.4rem;
+  border: 1px solid var(--cyan-500);
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    color 180ms ease,
+    background 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button-primary {
+  color: var(--navy-950);
+  background: var(--cyan-500);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.22);
+}
+
+.button-secondary {
+  color: var(--cyan-300);
+  background: rgba(1, 13, 26, 0.55);
+}
+
+.signal-mark {
+  position: absolute;
+  z-index: -1;
+  width: 340px;
+  aspect-ratio: 1;
+  border: 1px solid rgba(0, 255, 255, 0.24);
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 0 36px rgba(0, 255, 255, 0.025),
+    inset 0 0 0 74px rgba(0, 255, 255, 0.025);
+  animation: breathe 5s ease-in-out infinite;
+}
+
+.signal-mark-left {
+  top: 28%;
+  left: -220px;
+}
+
+.signal-mark-right {
+  right: -240px;
+  bottom: 8%;
+  animation-delay: -2.5s;
+}
+
+.evidence-strip {
+  position: relative;
+  z-index: 2;
+  margin-top: -2rem;
+}
+
+.evidence-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: rgba(9, 31, 50, 0.94);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.evidence-grid article {
+  min-height: 132px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.5rem;
+  border-right: 1px solid var(--line);
+}
+
+.evidence-grid article:last-child {
+  border-right: 0;
+}
+
+.evidence-grid strong {
+  color: var(--cyan-500);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+}
+
+.evidence-grid span {
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.technology-section {
+  padding-top: clamp(7rem, 11vw, 10rem);
+}
+
+.technology-grid,
+.cards-grid,
+.ecosystem-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.technology-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.feature-card,
+.vertical-card,
+.ecosystem-card,
+.founder-card {
+  position: relative;
+  padding: 1.6rem;
+  background: linear-gradient(145deg, var(--surface), rgba(4, 21, 37, 0.92));
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.feature-card::before,
+.vertical-card::before,
+.ecosystem-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 72px;
+  height: 2px;
+  background: var(--cyan-500);
+}
+
+.feature-card h3,
+.vertical-card h3,
+.ecosystem-card h3,
+.hpm-panel h3 {
+  margin: 0.6rem 0 0.8rem;
+  color: var(--white);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 1.4rem;
+}
+
+.feature-card p,
+.vertical-card p,
+.ecosystem-card p,
+.hpm-panel p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.card-index {
+  color: var(--cyan-500);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.hpm-panel {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 1rem;
+  padding: clamp(2rem, 5vw, 4rem);
+  background:
+    linear-gradient(120deg, rgba(13, 49, 65, 0.96), rgba(1, 13, 26, 0.96)),
+    url("/nautam-iot-protocol-site/bg-hertz.jpeg") center / cover;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.wave-visual {
+  min-height: 210px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  overflow: hidden;
+}
+
+.wave-visual span {
+  width: 4px;
+  height: 45%;
+  background: var(--cyan-500);
+  border-radius: 999px;
+  box-shadow: 0 0 16px rgba(0, 255, 255, 0.55);
+  animation: wave 1.8s ease-in-out infinite;
+}
+
+.wave-visual span:nth-child(2) {
+  height: 76%;
+  animation-delay: -0.25s;
+}
+
+.wave-visual span:nth-child(3) {
+  height: 100%;
+  animation-delay: -0.5s;
+}
+
+.wave-visual span:nth-child(4) {
+  height: 76%;
+  animation-delay: -0.75s;
+}
+
+.wave-visual span:nth-child(5) {
+  height: 45%;
+  animation-delay: -1s;
+}
+
+.capability-section {
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(9, 31, 50, 0.36),
+    transparent
+  );
+}
+
+.stage-group + .stage-group {
+  margin-top: 2.5rem;
+}
+
+.stage-label {
+  display: inline-flex;
+  margin-bottom: 1rem;
+  padding: 0.42rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.stage-demonstrated {
+  color: #b8ffdc;
+  background: rgba(39, 199, 117, 0.13);
+  border: 1px solid rgba(39, 199, 117, 0.35);
+}
+
+.stage-experimental {
+  color: #d9f8ff;
+  background: rgba(0, 174, 255, 0.12);
+  border: 1px solid rgba(0, 174, 255, 0.35);
+}
+
+.stage-qualification {
+  color: #fff0b5;
+  background: rgba(255, 195, 0, 0.1);
+  border: 1px solid rgba(255, 195, 0, 0.32);
+}
+
+.two-columns {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.three-columns {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.vertical-card {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.wide-card {
+  min-height: 220px;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+  background:
+    linear-gradient(100deg, rgba(9, 31, 50, 0.98), rgba(9, 31, 50, 0.72)),
+    url("/nautam-iot-protocol-site/bg-highway.jpeg") center / cover;
+}
+
+.wide-card > div {
+  max-width: 720px;
+}
+
+.vertical-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  color: var(--cyan-500);
+  background: rgba(0, 255, 255, 0.08);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.status {
+  display: inline-flex;
+  margin-top: 1.5rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.status.demonstrated {
+  color: #b8ffdc;
+  background: rgba(39, 199, 117, 0.14);
+}
+
+.status.experimental {
+  color: #d9f8ff;
+  background: rgba(0, 174, 255, 0.14);
+}
+
+.status.qualification {
+  color: #fff0b5;
+  background: rgba(255, 195, 0, 0.14);
+}
+
+.status.candidate {
+  color: #d8e3ea;
+  background: rgba(216, 227, 234, 0.1);
+}
+
+.applications-section,
+.research-section {
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.application-background {
+  background-image:
+    linear-gradient(90deg, rgba(1, 13, 26, 0.97), rgba(1, 13, 26, 0.62)),
+    url("/nautam-iot-protocol-site/bg-cityscape.jpeg");
+}
+
+.research-background {
+  background-image:
+    linear-gradient(90deg, rgba(1, 13, 26, 0.96), rgba(1, 13, 26, 0.72)),
+    url("/nautam-iot-protocol-site/bg-skyscrapers.jpeg");
+}
+
+.light-heading p {
+  color: #cfdae1;
+}
+
+.application-content,
+.research-content {
+  position: relative;
+  z-index: 1;
+}
+
+.application-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.application-list article {
+  padding: 1.5rem;
+  background: rgba(1, 13, 26, 0.7);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(10px);
+}
+
+.application-list h3 {
+  margin: 0 0 0.65rem;
+  color: var(--cyan-300);
+  font-family: "Space Grotesk", Arial, sans-serif;
+}
+
+.application-list p {
+  margin: 0;
+  color: #cfdae1;
+}
+
+.maturity-section {
+  background: var(--navy-900);
+}
+
+.maturity-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(3rem, 7vw, 7rem);
+  align-items: center;
+}
+
+.milestones {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.milestones li {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 1rem;
+  padding: 1.3rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.milestones li > span {
+  color: var(--cyan-500);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-weight: 800;
+}
+
+.milestones strong {
+  color: var(--white);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 1.1rem;
+}
+
+.milestones p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+
+.ecosystem-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.ecosystem-card {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background 180ms ease;
+}
+
+.ecosystem-card:is(a):hover {
+  transform: translateY(-4px);
+  border-color: var(--cyan-500);
+  background: var(--surface-strong);
+}
+
+.ecosystem-type {
+  color: var(--cyan-500);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.card-link,
+.card-note {
+  display: inline-block;
+  margin-top: auto;
+  padding-top: 1.5rem;
+  color: var(--cyan-300);
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.muted-card {
+  background: rgba(9, 31, 50, 0.55);
+}
+
+.publication-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.publication-grid a {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem;
+  color: inherit;
+  text-decoration: none;
+  background: rgba(1, 13, 26, 0.72);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+
+.publication-grid a:hover {
+  transform: translateY(-4px);
+  border-color: var(--cyan-500);
+}
+
+.publication-grid span,
+.publication-grid small {
+  color: var(--cyan-500);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-weight: 700;
+}
+
+.publication-grid strong {
+  max-width: 18ch;
+  color: var(--white);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  line-height: 1.1;
+}
+
+.about-section {
+  background:
+    linear-gradient(120deg, rgba(9, 31, 50, 0.96), rgba(1, 13, 26, 0.97)),
+    url("/nautam-iot-protocol-site/bg-buildings.jpeg") center / cover;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: clamp(3rem, 8vw, 8rem);
+  align-items: center;
+}
+
+.founder-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.founder-card img {
+  width: 110px;
+  height: auto;
+}
+
+.founder-card span,
+.founder-card small {
+  display: block;
+  color: var(--muted);
+}
+
+.founder-card strong {
+  display: block;
+  margin: 0.25rem 0;
+  color: var(--white);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 1.15rem;
+}
+
+.site-footer {
+  padding: 3rem 0;
+  background: #000a14;
+  border-top: 1px solid var(--line);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.footer-brand img {
+  width: 210px;
+  height: auto;
+}
+
+.footer-brand p,
+.footer-meta p {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.site-footer nav {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem 1.2rem;
+}
+
+.site-footer nav a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.site-footer nav a:hover {
+  color: var(--cyan-500);
+}
+
+.footer-meta {
+  text-align: right;
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    opacity: 0.36;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: scaleY(0.56);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media (max-width: 980px) {
+  .header-inner {
+    grid-template-columns: 1fr auto auto;
+    gap: 0.8rem;
+  }
+
+  .js-ready .menu-toggle {
+    display: block;
+    order: 2;
+  }
+
+  .js-ready .language-switch {
+    order: 3;
+  }
+
+  .js-ready .site-nav {
+    position: fixed;
+    top: var(--header-height);
+    right: 0;
+    left: 0;
+    display: grid;
+    gap: 0;
+    padding: 1rem 1.25rem 1.5rem;
+    background: rgba(1, 13, 26, 0.99);
+    border-bottom: 1px solid var(--line);
+    transform: translateY(-130%);
+    visibility: hidden;
+    transition:
+      transform 200ms ease,
+      visibility 200ms ease;
+  }
+
+  .js-ready .site-nav.open {
+    transform: translateY(0);
+    visibility: visible;
+  }
+
+  .site-nav a {
+    padding: 0.85rem 0;
+    border-bottom: 1px solid rgba(102, 255, 255, 0.12);
+  }
+
+  html:not(.js-ready) .site-header {
+    position: relative;
+  }
+
+  html:not(.js-ready) .header-inner {
+    grid-template-columns: 1fr;
+    padding-block: 1rem;
+  }
+
+  html:not(.js-ready) .site-nav {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0 1.25rem;
+  }
+
+  html:not(.js-ready) .language-switch {
+    display: none;
+  }
+
+  html:not(.js-ready) .hero {
+    padding-top: 4rem;
+  }
+
+  .technology-grid,
+  .ecosystem-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .three-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .maturity-grid,
+  .about-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-meta {
+    text-align: left;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .container {
+    width: min(calc(100% - 1.5rem), var(--container));
+  }
+
+  .header-inner {
+    grid-template-columns: 1fr auto auto;
+  }
+
+  .brand img {
+    width: 176px;
+  }
+
+  .language-switch button {
+    min-width: 2.2rem;
+    padding-inline: 0.48rem;
+  }
+
+  .hero {
+    min-height: 92svh;
+    padding-top: calc(var(--header-height) + 3rem);
+  }
+
+  .hero h1 {
+    font-size: clamp(2.45rem, 13vw, 4rem);
+  }
+
+  .hero-actions {
+    display: grid;
+  }
+
+  .button {
+    width: 100%;
+  }
+
+  .evidence-grid,
+  .technology-grid,
+  .two-columns,
+  .application-list,
+  .ecosystem-grid,
+  .publication-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .evidence-grid article {
+    min-height: 104px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .evidence-grid article:last-child {
+    border-bottom: 0;
+  }
+
+  .hpm-panel,
+  .wide-card {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .wave-visual {
+    width: 100%;
+    min-height: 150px;
+  }
+
+  .signal-mark {
+    width: 240px;
+  }
+
+  .founder-card {
+    align-items: flex-start;
+  }
+
+  .site-footer nav {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.error-page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background:
+    linear-gradient(rgba(1, 13, 26, 0.88), rgba(1, 13, 26, 0.97)),
+    url("/nautam-iot-protocol-site/bg-ocean-connections.jpeg") center / cover;
+}
+
+.error-page main {
+  width: min(100%, 680px);
+  padding: clamp(2rem, 6vw, 4rem);
+  text-align: center;
+  background: rgba(1, 13, 26, 0.86);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+}
+
+.error-page img {
+  width: min(100%, 320px);
+  height: auto;
+  margin: 0 auto 2rem;
+}
+
+.error-page .error-code {
+  margin: 0;
+  color: var(--cyan-500);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: clamp(4rem, 15vw, 8rem);
+  font-weight: 700;
+  line-height: 0.9;
+}
+
+.error-page h1 {
+  margin: 1rem 0 0.75rem;
+  color: var(--white);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+}
+
+.error-page p:not(.error-code) {
+  margin: 0 0 2rem;
+  color: var(--muted);
+}
