@@ -144,6 +144,147 @@
       footerTagline: "The Frequency That Connects Everything.",
       footerStage: "Nautam · Prova de conceito digital · TRL 3",
     },
+    es: {
+      documentTitle: "Nautam IoT Protocol — Hubstry Deep Tech",
+      ogTitle: "Nautam IoT Protocol — Hubstry Deep Tech",
+      ogDescription:
+        "Comunicación armónica digital para dispositivos y ciudades conectadas.",
+      description:
+        "Nautam es una tecnología brasileña de comunicación armónica digital para aplicaciones IoT y Smart Cities, desarrollada por Hubstry Deep Tech.",
+      skipLink: "Saltar al contenido",
+      menuOpen: "Abrir menú",
+      menuClose: "Cerrar menú",
+      navTechnology: "Tecnología",
+      navCapabilities: "Capacidades",
+      navApplications: "Aplicaciones",
+      navEcosystem: "Ecosistema",
+      navResearch: "Investigación",
+      navAbout: "Hubstry",
+      brandHome: "Nautam — inicio",
+      navMainLabel: "Navegación principal",
+      navFooterLabel: "Navegación del pie de página",
+      languageLabel: "Idioma",
+      waveLabel: "Representación visual de ondas armónicas",
+      heroEyebrow: "Hubstry Deep Tech · Brasil · Visión internacional",
+      heroTitle: "Comunicación armónica digital para ciudades conectadas",
+      heroLead:
+        "Nautam organiza direcciones y canales de dispositivos IoT mediante las relaciones matemáticas de la serie armónica. Hoy transmite datos públicos reales de América Latina en señales digitales.",
+      heroPrimary: "Escucha Nautam LATAM",
+      heroSecondary: "Conoce la tecnología",
+      evidenceTrl: "Prueba de concepto digital",
+      evidenceH16: "159 razones irreducibles",
+      evidenceOmnigrid: "318 direcciones lógicas",
+      evidenceHpm: "12 canales coherentes en el perfil digital probado",
+      evidenceLabel: "Base técnica demostrada",
+      technologyEyebrow: "Fundamentos tecnológicos",
+      technologyTitle: "HALE + HPG: matemática aplicada a la comunicación",
+      technologyIntro:
+        "El framework organiza identidades y canales mediante relaciones racionales de la serie armónica. La propuesta crea una base determinista para direccionamiento, composición de señales y recepción digital.",
+      haleText:
+        "Harmonic Addressing & Labeling Equation: proceso matemático de direccionamiento y organización de dispositivos.",
+      hpgText:
+        "Harmonic Protocol Grid: grilla lógica que relaciona razones armónicas, polaridades y canales digitales.",
+      h16Text:
+        "159 razones positivas irreducibles en la definición rectangular 1 ≤ a,b ≤ 16.",
+      omnigridText:
+        "H16 combinado con dos polaridades forma 318 direcciones lógicas bidimensionales.",
+      hpmTitle: "Un perfil digital coherente y reproducible",
+      hpmText:
+        "El perfil experimental usa 12 canales, frecuencia de muestreo de 48 kHz, 480 muestras por trama de 10 ms, frecuencia fundamental de 6 kHz, PCM de 16 bits y receptor Goertzel.",
+      capabilitiesEyebrow: "Capacidades y verticales",
+      capabilitiesTitle: "Datos públicos reales en señales digitales",
+      capabilitiesIntro:
+        "Cada vertical conecta Nautam con una fuente pública y un problema concreto.",
+      stageDemonstrated: "Verticales integradas",
+      stageExperimental: "Verticales experimentales",
+      stageQualification: "Verticales en estudio",
+      smartAirText:
+        "Calidad del aire en Estados Unidos, con datos de AirNow recibidos a través de OpenAQ.",
+      smartEnergyText:
+        "Carga y generación hidráulica, eólica y solar del Sistema Interconectado Nacional de Brasil, publicadas por el ONS.",
+      smartMobilityText:
+        "Telemetría de los autobuses de Río de Janeiro, publicada por la Secretaría Municipal de Transportes (SMTR), en una trama digital propia.",
+      smartClimateText:
+        "Temperatura y viento en la zona de 12 puertos latinoamericanos, con informes de aeropuertos publicados por la NOAA. Base de Nautam LATAM.",
+      smartCoastText:
+        "Aplicaciones costeras y oceanográficas, como nivel del mar y condiciones de operación.",
+      smartWaterText:
+        "Aplicaciones para el monitoreo de ríos, embalses y abastecimiento de agua.",
+      statusIntegrated: "Integrada",
+      statusExperimental: "Experimental",
+      statusCandidate: "En estudio",
+      applicationsEyebrow: "Aplicaciones",
+      applicationsTitle:
+        "Una plataforma de investigación para sistemas conectados",
+      applicationsIntro:
+        "Desarrollado en Brasil para desafíos globales, Nautam investiga cómo la organización armónica puede apoyar aplicaciones IoT en ciudades, energía, movilidad, medio ambiente e infraestructura.",
+      applicationCitiesTitle: "Ciudades inteligentes",
+      applicationCitiesText:
+        "Organización digital de telemetría para calidad ambiental, movilidad urbana y servicios conectados.",
+      applicationInfrastructureTitle: "Infraestructura y energía",
+      applicationInfrastructureText:
+        "Representación armónica de datos operativos publicados por organismos oficiales.",
+      applicationEnvironmentTitle: "Inteligencia ambiental",
+      applicationEnvironmentText:
+        "Datos de aire, clima, agua y costa, siempre con origen y licencia identificados.",
+      maturityEyebrow: "Madurez tecnológica",
+      maturityTitle: "TRL 3: prueba de concepto digital reproducible",
+      maturityText:
+        "TRL es el nivel de madurez tecnológica, de 1 a 9. En la etapa actual, Nautam transmite lecturas públicas reales por audio digital entre programas independientes, en computadoras distintas. El código y los resultados están abiertos para su verificación.",
+      milestoneFrameTitle: "Mensaje completo: demostrado",
+      milestoneFrameText:
+        "Dirección, valor, hora y verificación de errores recuperados solo a partir del audio.",
+      milestoneEvidenceTitle: "Resultados abiertos: publicado",
+      milestoneEvidenceText:
+        "Código, datos y metodología disponibles en el repositorio.",
+      milestonePhysicalTitle: "Validación en campo: próxima etapa",
+      milestonePhysicalText:
+        "Ensayos en entornos reales con empresas, gobiernos y centros de investigación asociados.",
+      ecosystemEyebrow: "Ecosistema de demostraciones",
+      ecosystemTitle: "Prueba Nautam",
+      ecosystemIntro:
+        "Escucha la transmisión, explora la matemática y consulta el código.",
+      repoTitle: "Repositorio principal",
+      repoText:
+        "Código abierto a consulta, documentación técnica e historial del proyecto.",
+      simulatorTitle: "Energía y movilidad",
+      simulatorText:
+        "Energía de Brasil y autobuses de Río en canales armónicos, con lecturas públicas reales.",
+      streamlitTitle: "Panel matemático",
+      streamlitText:
+        "Explora la codificación y la recuperación de lecturas públicas reales en los canales armónicos de Nautam.",
+      orcidTitle: "Autoría",
+      openLink: "Abrir ↗",
+      researchEyebrow: "Publicaciones técnicas",
+      researchTitle: "Fundamentos publicados y citables",
+      researchIntro:
+        "Conoce los fundamentos matemáticos de Nautam, documentados en las publicaciones técnicas HALE y HPG disponibles en Zenodo.",
+      aboutTitle: "Deep tech brasileña con visión internacional",
+      aboutText:
+        "Hubstry desarrolla Nautam en Brasil y conecta investigación matemática, ingeniería de software y aplicaciones para ciudades, logística e infraestructura.",
+      founderLabel: "Fundador y autor",
+      founderLogoAlt: "Símbolo de Nautam",
+      founderLocation: "Hubstry Deep Tech · Brasil",
+      newTab: "se abre en una pestaña nueva",
+      latamEyebrow: "Demostración en vivo",
+      latamTitle: "El clima de 12 puertos viaja en un sonido",
+      latamText:
+        "Elige un puerto en el mapa. Nautam convierte la lectura meteorológica de un aeropuerto de la zona en un archivo de audio, y el receptor recupera puerto, valor y hora en el propio navegador, con verificación de errores.",
+      latamPorts: "puertos",
+      latamCountries: "países latinoamericanos",
+      latamLanguages: "idiomas: portugués, español e inglés",
+      latamMapAlt: "Mapa con 12 puertos en 8 países de América Latina",
+      latamOpen: "Abrir la demostración",
+      latamNote:
+        "Observaciones públicas de la NOAA, agencia de océanos y atmósfera de Estados Unidos. Canal digital emulado por software.",
+      latamCardText:
+        "Mapa de 12 puertos, audio, espectro y recuperación del mensaje en el navegador.",
+      methodTitle: "Metodología y resultados",
+      methodText:
+        "Cómo se hicieron los ensayos, con cifras, condiciones y límites.",
+      footerTagline: "The Frequency That Connects Everything.",
+      footerStage: "Nautam · Prueba de concepto digital · TRL 3",
+    },
     en: {
       documentTitle: "Nautam IoT Protocol — Hubstry Deep Tech",
       ogTitle: "Nautam IoT Protocol — Hubstry Deep Tech",
@@ -324,7 +465,7 @@
     currentLanguage = language;
     const dictionary = translations[language];
 
-    document.documentElement.lang = language === "pt" ? "pt-BR" : "en";
+    document.documentElement.lang = language === "pt" ? "pt-BR" : language;
     document.title = dictionary.documentTitle;
     if (description)
       description.setAttribute("content", dictionary.description);
@@ -345,10 +486,8 @@
 
     document.querySelectorAll("[data-href-en]").forEach((element) => {
       element.dataset.hrefPt ??= element.getAttribute("href");
-      element.setAttribute(
-        "href",
-        language === "en" ? element.dataset.hrefEn : element.dataset.hrefPt,
-      );
+      const target = { pt: "hrefPt", es: "hrefEs", en: "hrefEn" }[language];
+      element.setAttribute("href", element.dataset[target]);
     });
 
     document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
@@ -425,10 +564,14 @@
     // Keep Portuguese as the default language.
   }
 
-  if (queryLanguage === "pt" || queryLanguage === "en") {
+  const browserLanguage = navigator.language?.slice(0, 2);
+  if (Object.hasOwn(translations, queryLanguage ?? "")) {
     preferredLanguage = queryLanguage;
-  } else if (!storedLanguage && navigator.language?.startsWith("en")) {
-    preferredLanguage = "en";
+  } else if (
+    !storedLanguage &&
+    Object.hasOwn(translations, browserLanguage ?? "")
+  ) {
+    preferredLanguage = browserLanguage;
   }
 
   setLanguage(preferredLanguage);
