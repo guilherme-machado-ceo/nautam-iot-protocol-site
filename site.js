@@ -28,9 +28,9 @@
       heroEyebrow: "Hubstry Deep Tech · Brasil · Visão internacional",
       heroTitle: "Comunicação harmônica digital para cidades conectadas",
       heroLead:
-        "O Nautam investiga uma nova organização matemática de canais para dispositivos IoT, combinando endereçamento harmônico, processamento digital e dados públicos qualificados.",
-      heroPrimary: "Conheça a tecnologia",
-      heroSecondary: "Explore as demonstrações",
+        "O Nautam organiza endereços e canais de dispositivos IoT pelas relações matemáticas da série harmônica. Hoje, transmite dados públicos reais da América Latina em sinais digitais.",
+      heroPrimary: "Ouça o Nautam LATAM",
+      heroSecondary: "Conheça a tecnologia",
       evidenceTrl: "Prova de conceito digital",
       evidenceH16: "159 razões irredutíveis",
       evidenceOmnigrid: "318 endereços lógicos",
@@ -52,29 +52,28 @@
       hpmText:
         "O perfil experimental usa 12 canais, taxa de 48 kHz, 480 amostras por quadro de 10 ms, frequência fundamental de 6 kHz, PCM de 16 bits e receptor Goertzel.",
       capabilitiesEyebrow: "Capacidades e verticais",
-      capabilitiesTitle: "Evidência digital organizada por estágio",
+      capabilitiesTitle: "Dados públicos reais em sinais digitais",
       capabilitiesIntro:
-        "O programa diferencia capacidades demonstradas, implementações experimentais, qualificações de fontes e aplicações candidatas.",
-      stageDemonstrated: "Capacidades demonstradas",
-      stageExperimental: "Implementação experimental",
-      stageQualification: "Qualificação e aplicações candidatas",
+        "Cada vertical conecta o Nautam a uma fonte pública e a um problema concreto.",
+      stageDemonstrated: "Verticais integradas",
+      stageExperimental: "Verticais experimentais",
+      stageQualification: "Verticais em estudo",
       smartAirText:
-        "Observações elegíveis de qualidade do ar da AirNow, nos Estados Unidos, integradas por meio da OpenAQ.",
+        "Qualidade do ar nos Estados Unidos, com dados da AirNow recebidos pela OpenAQ.",
       smartEnergyText:
         "Carga e geração hidráulica, eólica e solar do Sistema Interligado Nacional, publicadas pelo ONS.",
       smartMobilityText:
-        "Quadro HPM-D48 separado para telemetria de ônibus da SMTR no Rio de Janeiro. A implementação é opt-in, usa mapa provisório e ainda depende da homologação longitudinal.",
+        "Telemetria dos ônibus do Rio de Janeiro, publicada pela Secretaria Municipal de Transportes (SMTR), em um quadro digital próprio.",
       smartClimateText:
-        "Vertical em qualificação de fontes de dados para observações meteorológicas por estações físicas.",
+        "Temperatura e vento na região de 12 portos latino-americanos, com boletins de aeroportos publicados pela NOAA. Base do Nautam LATAM.",
       smartCoastText:
-        "Vertical candidata para aplicações costeiras e oceanográficas, com qualificação de fontes como etapa própria.",
+        "Aplicações costeiras e oceanográficas, como nível do mar e condições de operação.",
       smartWaterText:
-        "Vertical candidata a uma qualificação futura delimitada, sem data ou compromisso de implementação.",
+        "Aplicações para monitoramento de rios, reservatórios e abastecimento.",
       statusIntegrated: "Integrada",
       statusExperimental: "Experimental",
-      statusQualification: "Em qualificação",
-      statusCandidate: "Candidata",
-      applicationsEyebrow: "Aplicações globais em investigação",
+      statusCandidate: "Em estudo",
+      applicationsEyebrow: "Aplicações",
       applicationsTitle: "Uma plataforma de pesquisa para sistemas conectados",
       applicationsIntro:
         "Desenvolvido no Brasil para desafios globais, o Nautam investiga como a organização harmônica pode apoiar aplicações IoT em cidades, energia, mobilidade, ambiente e infraestrutura.",
@@ -83,52 +82,65 @@
         "Organização digital de telemetria para qualidade ambiental, mobilidade urbana e serviços conectados.",
       applicationInfrastructureTitle: "Infraestrutura e energia",
       applicationInfrastructureText:
-        "Representação harmônica de observações operacionais publicadas por fontes qualificadas.",
+        "Representação harmônica de dados operacionais publicados por órgãos oficiais.",
       applicationEnvironmentTitle: "Inteligência ambiental",
       applicationEnvironmentText:
-        "Pesquisa orientada a ar, clima, água e costa com proveniência, licenciamento e qualidade de dados como gates.",
+        "Dados de ar, clima, água e costa, sempre com origem e licença identificadas.",
       maturityEyebrow: "Maturidade tecnológica",
-      maturityTitle: "TRL 3: evidência digital reproduzível",
+      maturityTitle: "TRL 3: prova de conceito digital reproduzível",
       maturityText:
-        "O Nautam já demonstra geração e recepção de quadros digitais, coerência do HPM-D48, reconstrução por canal emulado e integração com fontes públicas. Essa base sustenta a próxima agenda de validação.",
-      milestoneFrameTitle: "Quadro e integridade",
+        "TRL é o nível de maturidade tecnológica, de 1 a 9. No estágio atual, o Nautam transmite leituras públicas reais por áudio digital entre programas independentes, em computadores diferentes. O código e os resultados estão abertos para verificação.",
+      milestoneFrameTitle: "Mensagem completa: demonstrado",
       milestoneFrameText:
-        "Completar enquadramento binário, sincronização e medição de erro.",
-      milestoneEvidenceTitle: "Artefatos verificáveis",
+        "Endereço, valor, horário e verificação de erro recuperados somente a partir do áudio.",
+      milestoneEvidenceTitle: "Resultados abertos: publicado",
       milestoneEvidenceText:
-        "Publicar evidências digitais com hashes e proveniência.",
-      milestonePhysicalTitle: "Canal físico",
+        "Código, dados e metodologia disponíveis no repositório.",
+      milestonePhysicalTitle: "Validação em campo: próxima etapa",
       milestonePhysicalText:
-        "Medir alcance, energia e interferência com parceiro e equipamento.",
+        "Ensaios em ambiente real com empresas, governos e centros de pesquisa parceiros.",
       ecosystemEyebrow: "Ecossistema de demonstrações",
-      ecosystemTitle: "Do conceito visual à evidência digital",
+      ecosystemTitle: "Experimente o Nautam",
       ecosystemIntro:
-        "Cada superfície tem uma finalidade específica. Os links abaixo foram autorizados pelo fundador; a disponibilidade externa pode variar conforme a plataforma.",
+        "Ouça a transmissão, explore a matemática e consulte o código.",
       repoTitle: "Repositório principal",
-      repoText: "Código, documentação técnica e fonte de verdade tecnológica.",
-      simulatorTitle: "Simulador visual",
-      simulatorText: "Interface conceitual com atividade e métricas simuladas.",
+      repoText:
+        "Código aberto à consulta, documentação técnica e histórico do projeto.",
+      simulatorTitle: "Energia e mobilidade",
+      simulatorText:
+        "Energia do Brasil e ônibus do Rio em canais harmônicos, com leituras públicas reais.",
       streamlitTitle: "Dashboard matemático",
       streamlitText:
-        "Matemática HALE/HPG real sobre entradas simuladas. No plano gratuito, a aplicação pode estar temporariamente hibernando.",
-      liveText:
-        "Processamento de observações públicas reais por quadros digitais e canal emulado. O endereço operacional ainda não foi confirmado.",
-      swaggerText:
-        "Documentação da API em /docs num host configurado. Nenhum endpoint público é anunciado sem evidência operacional.",
-      orcidTitle: "Autoria científica",
+        "Explore a codificação e a recuperação de leituras públicas reais nos canais harmônicos do Nautam.",
+      orcidTitle: "Autoria",
       openLink: "Abrir ↗",
-      availabilityPending: "Publicação a confirmar",
-      researchEyebrow: "Publicações científicas",
+      researchEyebrow: "Publicações técnicas",
       researchTitle: "Fundamentos publicados e citáveis",
       researchIntro:
-        "Os registros Zenodo documentam os fundamentos HALE e HPG. Revisão científica independente e validação física são gates separados da publicação com DOI.",
+        "Conheça os fundamentos matemáticos do Nautam, documentados nas publicações técnicas HALE e HPG disponíveis no Zenodo.",
       aboutTitle: "Deep tech brasileira com visão internacional",
       aboutText:
-        "A Hubstry desenvolve o Nautam no Brasil e conecta pesquisa matemática, engenharia de software e aplicações de cidades inteligentes. O programa avança por evidências, qualificações e entregas digitais reproduzíveis.",
+        "A Hubstry desenvolve o Nautam no Brasil e conecta pesquisa matemática, engenharia de software e aplicações para cidades, logística e infraestrutura.",
       founderLabel: "Fundador e autor",
       founderLogoAlt: "Símbolo Nautam",
       founderLocation: "Hubstry Deep Tech · Brasil",
       newTab: "abre em nova aba",
+      latamEyebrow: "Demonstração ao vivo",
+      latamTitle: "O clima de 12 portos viaja em um som",
+      latamText:
+        "Escolha um porto no mapa. O Nautam transforma a leitura meteorológica de um aeroporto da região em um arquivo de áudio, e o receptor recupera porto, valor e horário no próprio navegador, com verificação de erro.",
+      latamPorts: "portos",
+      latamCountries: "países latino-americanos",
+      latamLanguages: "idiomas: português, espanhol e inglês",
+      latamMapAlt: "Mapa com 12 portos em 8 países da América Latina",
+      latamOpen: "Abrir a demonstração",
+      latamNote:
+        "Observações públicas da NOAA, agência de oceanos e atmosfera dos Estados Unidos. Canal digital emulado em software.",
+      latamCardText:
+        "Mapa de 12 portos, áudio, espectro e recuperação da mensagem no navegador.",
+      methodTitle: "Metodologia e resultados",
+      methodText:
+        "Como os ensaios foram feitos, com números, condições e limites.",
       footerTagline: "The Frequency That Connects Everything.",
       footerStage: "Nautam · Prova de conceito digital · TRL 3",
     },
@@ -156,9 +168,9 @@
       heroEyebrow: "Hubstry Deep Tech · Brazil · International vision",
       heroTitle: "Harmonic digital communication for connected cities",
       heroLead:
-        "Nautam investigates a new mathematical organization of channels for IoT devices, combining harmonic addressing, digital processing, and qualified public data.",
-      heroPrimary: "Discover the technology",
-      heroSecondary: "Explore demonstrations",
+        "Nautam organizes IoT device addresses and channels through the mathematical relationships of the harmonic series. Today, it carries real public data from Latin America in digital signals.",
+      heroPrimary: "Listen to Nautam LATAM",
+      heroSecondary: "Discover the technology",
       evidenceTrl: "Digital proof of concept",
       evidenceH16: "159 irreducible ratios",
       evidenceOmnigrid: "318 logical addresses",
@@ -180,29 +192,28 @@
       hpmText:
         "The experimental profile uses 12 channels, a 48 kHz sample rate, 480 samples per 10 ms frame, a 6 kHz fundamental frequency, 16-bit PCM, and a Goertzel receiver.",
       capabilitiesEyebrow: "Capabilities and verticals",
-      capabilitiesTitle: "Digital evidence organized by stage",
+      capabilitiesTitle: "Real public data in digital signals",
       capabilitiesIntro:
-        "The program distinguishes demonstrated capabilities, experimental implementations, source qualifications, and candidate applications.",
-      stageDemonstrated: "Demonstrated capabilities",
-      stageExperimental: "Experimental implementation",
-      stageQualification: "Qualification and candidate applications",
+        "Each vertical connects Nautam to a public source and a concrete problem.",
+      stageDemonstrated: "Integrated verticals",
+      stageExperimental: "Experimental verticals",
+      stageQualification: "Verticals under study",
       smartAirText:
-        "Eligible AirNow air-quality observations from the United States, integrated through OpenAQ.",
+        "Air quality in the United States, with AirNow data received through OpenAQ.",
       smartEnergyText:
         "Load and hydro, wind, and solar generation from Brazil's National Interconnected System, published by ONS.",
       smartMobilityText:
-        "A separate HPM-D48 frame for SMTR bus telemetry in Rio de Janeiro. The implementation is opt-in, uses a provisional map, and still depends on longitudinal approval.",
+        "Bus telemetry from Rio de Janeiro, published by the Municipal Transport Department (SMTR), in a dedicated digital frame.",
       smartClimateText:
-        "A vertical qualifying data sources for meteorological observations from physical stations.",
+        "Temperature and wind in the area of 12 Latin American ports, from airport reports published by NOAA. The basis of Nautam LATAM.",
       smartCoastText:
-        "A candidate vertical for coastal and oceanographic applications, with source qualification as a dedicated stage.",
+        "Coastal and oceanographic applications, such as sea level and operating conditions.",
       smartWaterText:
-        "A candidate vertical for a future bounded qualification, without a delivery date or implementation commitment.",
+        "Applications for monitoring rivers, reservoirs, and water supply.",
       statusIntegrated: "Integrated",
       statusExperimental: "Experimental",
-      statusQualification: "In qualification",
-      statusCandidate: "Candidate",
-      applicationsEyebrow: "Global applications under investigation",
+      statusCandidate: "Under study",
+      applicationsEyebrow: "Applications",
       applicationsTitle: "A research platform for connected systems",
       applicationsIntro:
         "Developed in Brazil for global challenges, Nautam investigates how harmonic organization can support IoT applications across cities, energy, mobility, the environment, and infrastructure.",
@@ -211,54 +222,65 @@
         "Digital telemetry organization for environmental quality, urban mobility, and connected services.",
       applicationInfrastructureTitle: "Infrastructure and energy",
       applicationInfrastructureText:
-        "Harmonic representation of operational observations published by qualified sources.",
+        "Harmonic representation of operational data published by official bodies.",
       applicationEnvironmentTitle: "Environmental intelligence",
       applicationEnvironmentText:
-        "Research focused on air, climate, water, and coast, with provenance, licensing, and data quality as gates.",
+        "Air, climate, water, and coastal data, always with identified source and license.",
       maturityEyebrow: "Technology maturity",
-      maturityTitle: "TRL 3: reproducible digital evidence",
+      maturityTitle: "TRL 3: reproducible digital proof of concept",
       maturityText:
-        "Nautam already demonstrates digital-frame generation and reception, HPM-D48 coherence, reconstruction over an emulated channel, and integration with public sources. This foundation supports the next validation agenda.",
-      milestoneFrameTitle: "Framing and integrity",
+        "TRL is the technology readiness level, from 1 to 9. At the current stage, Nautam carries real public readings as digital audio between independent programs on different computers. The code and results are open for verification.",
+      milestoneFrameTitle: "Complete message: demonstrated",
       milestoneFrameText:
-        "Complete binary framing, synchronization, and error measurement.",
-      milestoneEvidenceTitle: "Verifiable artifacts",
+        "Address, value, time, and error check recovered from the audio alone.",
+      milestoneEvidenceTitle: "Open results: published",
       milestoneEvidenceText:
-        "Publish digital evidence with hashes and provenance.",
-      milestonePhysicalTitle: "Physical channel",
+        "Code, data, and methodology available in the repository.",
+      milestonePhysicalTitle: "Field validation: next step",
       milestonePhysicalText:
-        "Measure range, energy, and interference with a partner and equipment.",
+        "Trials in real environments with partner companies, governments, and research centers.",
       ecosystemEyebrow: "Demonstration ecosystem",
-      ecosystemTitle: "From visual concept to digital evidence",
+      ecosystemTitle: "Try Nautam",
       ecosystemIntro:
-        "Each surface has a specific purpose. The links below were authorized by the founder; external availability may vary by platform.",
+        "Listen to the transmission, explore the mathematics, and read the code.",
       repoTitle: "Main repository",
       repoText:
-        "Code, technical documentation, and technology source of truth.",
-      simulatorTitle: "Visual simulator",
+        "Publicly viewable code, technical documentation, and project history.",
+      simulatorTitle: "Energy and mobility",
       simulatorText:
-        "A conceptual interface with simulated activity and metrics.",
+        "Brazil's energy and Rio's buses in harmonic channels, with real public readings.",
       streamlitTitle: "Mathematical dashboard",
       streamlitText:
-        "Real HALE/HPG mathematics over simulated inputs. On the free plan, the application may be temporarily asleep.",
-      liveText:
-        "Processing of real public observations through digital frames and an emulated channel. The operational address has not yet been confirmed.",
-      swaggerText:
-        "API documentation at /docs on a configured host. No public endpoint is announced without operational evidence.",
-      orcidTitle: "Scientific authorship",
+        "Explore how real public readings are encoded and recovered in Nautam's harmonic channels.",
+      orcidTitle: "Authorship",
       openLink: "Open ↗",
-      availabilityPending: "Publication to be confirmed",
-      researchEyebrow: "Scientific publications",
+      researchEyebrow: "Technical publications",
       researchTitle: "Published and citable foundations",
       researchIntro:
-        "The Zenodo records document the HALE and HPG foundations. Independent scientific review and physical validation are separate evidence gates from DOI publication.",
+        "Explore the mathematical foundations of Nautam, documented in the HALE and HPG technical publications available on Zenodo.",
       aboutTitle: "Brazilian deep tech with an international vision",
       aboutText:
-        "Hubstry develops Nautam in Brazil, connecting mathematical research, software engineering, and smart-city applications. The program advances through evidence, qualification, and reproducible digital deliveries.",
+        "Hubstry develops Nautam in Brazil, connecting mathematical research, software engineering, and applications for cities, logistics, and infrastructure.",
       founderLabel: "Founder and author",
       founderLogoAlt: "Nautam symbol",
       founderLocation: "Hubstry Deep Tech · Brazil",
       newTab: "opens in a new tab",
+      latamEyebrow: "Live demonstration",
+      latamTitle: "The weather at 12 ports travels in a sound",
+      latamText:
+        "Pick a port on the map. Nautam turns the weather reading from an airport in the area into an audio file, and the receiver recovers the port, value, and time right in your browser, with error checking.",
+      latamPorts: "ports",
+      latamCountries: "Latin American countries",
+      latamLanguages: "languages: Portuguese, Spanish, and English",
+      latamMapAlt: "Map of 12 ports in 8 Latin American countries",
+      latamOpen: "Open the demonstration",
+      latamNote:
+        "Public observations from NOAA, the US ocean and atmosphere agency. Software-emulated digital channel.",
+      latamCardText:
+        "Map of 12 ports, audio, spectrum, and message recovery in the browser.",
+      methodTitle: "Methodology and results",
+      methodText:
+        "How the tests were run, with figures, conditions, and limits.",
       footerTagline: "The Frequency That Connects Everything.",
       footerStage: "Nautam · Digital proof of concept · TRL 3",
     },
@@ -321,6 +343,14 @@
       if (dictionary[key]) element.setAttribute("aria-label", dictionary[key]);
     });
 
+    document.querySelectorAll("[data-href-en]").forEach((element) => {
+      element.dataset.hrefPt ??= element.getAttribute("href");
+      element.setAttribute(
+        "href",
+        language === "en" ? element.dataset.hrefEn : element.dataset.hrefPt,
+      );
+    });
+
     document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
       const key = element.dataset.i18nAlt;
       if (dictionary[key]) element.setAttribute("alt", dictionary[key]);
@@ -329,7 +359,7 @@
     document.querySelectorAll('a[target="_blank"]').forEach((link) => {
       link.setAttribute(
         "aria-label",
-        `${link.innerText.trim()} (${dictionary.newTab})`,
+        `${link.innerText.trim() || link.querySelector("img")?.alt || ""} (${dictionary.newTab})`,
       );
     });
 
