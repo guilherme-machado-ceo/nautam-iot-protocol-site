@@ -1046,7 +1046,7 @@ a {
   }
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 1140px) {
   .header-inner {
     grid-template-columns: 1fr auto auto;
     gap: 0.8rem;
@@ -1148,12 +1148,12 @@ a {
   }
 
   .brand img {
-    width: 176px;
+    width: 158px;
   }
 
   .language-switch button {
     min-width: 2.2rem;
-    padding-inline: 0.48rem;
+    padding-inline: 0.4rem;
   }
 
   .hero {
